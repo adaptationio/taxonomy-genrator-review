@@ -1,0 +1,7 @@
+# never publish the plaintext or the build chain — only the encrypted index.html ships
+report-content.html
+build.mjs
+*.pw
+.pw
+node_modules/
+.DS_Store
